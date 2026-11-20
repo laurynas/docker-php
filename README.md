@@ -55,5 +55,5 @@ docker pull kurmisrainas/php:8.5   # or 7.4
 ### Email
 
 msmtp is configured by default to send via port 25 (no TLS, no auth) to host `mail`.
-The envelope-from address is taken from the message `From` header (`from %F`), so each site's domain comes from the application.
+`sendmail_path` uses `--read-envelope-from`, so the envelope-from address is taken from the message `From` header (each site's domain comes from the application).
 Override by replacing `/etc/msmtprc` or mounting your own config.
