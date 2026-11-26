@@ -8,6 +8,7 @@ Enables email sending via msmtp (PHP `sendmail_path`).
 Extra PHP features enabled:
 - MySQL (`mysqli`)
 - GD (with JPEG support)
+- EXIF
 - Zip
 - OPcache (7.x only; 8.x ships it as core)
 

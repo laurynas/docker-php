@@ -15,7 +15,7 @@ RUN set -eux; \
         msmtp \
     ; \
     docker-php-ext-configure gd --with-jpeg; \
-    docker-php-ext-install gd mysqli zip; \
+    docker-php-ext-install exif gd mysqli zip; \
     a2enmod rewrite remoteip; \
     a2enconf remoteip tuning;
 
