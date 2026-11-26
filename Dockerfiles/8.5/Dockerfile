@@ -11,10 +11,11 @@ RUN set -eux; \
         default-libmysqlclient-dev \
         libpng-dev \
         libjpeg62-turbo-dev \
+        libwebp-dev \
         libzip-dev \
         msmtp \
     ; \
-    docker-php-ext-configure gd --with-jpeg; \
+    docker-php-ext-configure gd --with-jpeg --with-webp; \
     docker-php-ext-install exif gd mysqli zip; \
     a2enmod rewrite remoteip; \
     a2enconf remoteip tuning;
